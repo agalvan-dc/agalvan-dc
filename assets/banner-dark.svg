@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="agalvan- — systems programming, C and Linux internals">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a371f7"/>
+      <stop offset="1" stop-color="#58a6ff"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#c9d1d9" stroke-opacity="0.035"/>
+    </pattern>
+    <style>
+      .name { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 56px; font-weight: 700; letter-spacing: -2px; fill: #f0f6fc; }
+      .role { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 19px; fill: #8b949e; }
+      .tag  { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; letter-spacing: 3px; fill: #a371f7; }
+      .term { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="240" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="240" rx="18" fill="url(#grid)"/>
+  <rect x="56" y="52" width="4" height="136" rx="2" fill="url(#accent)"/>
+
+  <text class="name" x="84" y="105">agalvan-</text>
+  <text class="role" x="86" y="145">systems programming · C · Linux internals</text>
+  <text class="tag"  x="86" y="181">42 MADRID / LOW-LEVEL ENGINEERING</text>
+
+  <g>
+    <rect x="790" y="52" width="350" height="136" rx="10" fill="#0b0f14" stroke="#30363d"/>
+    <circle cx="812" cy="72" r="5" fill="#ff5f56"/>
+    <circle cx="830" cy="72" r="5" fill="#ffbd2e"/>
+    <circle cx="848" cy="72" r="5" fill="#27c93f"/>
+    <text class="term" x="812" y="100" fill="#8b949e">$ whoami</text>
+    <text class="term" x="812" y="122" fill="#c9d1d9">agalvan-</text>
+    <text class="term" x="812" y="148" fill="#8b949e">$ cat focus.txt</text>
+    <text class="term" x="812" y="170" fill="#a371f7">low-level · systems · C</text>
+  </g>
+</svg>
