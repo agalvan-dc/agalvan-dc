@@ -8,7 +8,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Systems+%26+backend+developer;C+%C2%B7+Linux+%C2%B7+POSIX+internals;FastAPI+%C2%B7+PostgreSQL+%C2%B7+Redis;I+build+the+layer+below" alt="Systems and backend developer" />
 
-2nd-year Telecommunications Engineering student at UC3M · 42 Madrid, level 5.5 · **Open to fully remote part-time work (20 h/week)**
+2nd-year Telecommunications Engineering student at UC3M · 42 Madrid, level 5.5 · **Open to fully remote part-time work (~20 h/week, flexible)**
 
 I build the layers most people take for granted: **memory allocators, UNIX shells, concurrency primitives and graphics engines**. My favourite place is the boundary between C, the operating system and the hardware.
 
@@ -29,7 +29,7 @@ I build the layers most people take for granted: **memory allocators, UNIX shell
 $ whoami
 armando — 2nd-year Telecommunications Engineering (UC3M) + 42 Madrid, level 5.5
 $ cat /proc/armando/status
-State:    open to fully remote part-time work (20 h/week, more in holidays)
+State:    open to fully remote part-time work (~20 h/week, flexible, more in holidays)
 Stack:    C · Python · Linux/POSIX · FastAPI · PostgreSQL/PostGIS · Redis · Docker
 English:  C1 certified, full professional fluency
 ```
@@ -100,7 +100,9 @@ A Wolfenstein-style engine built from first principles: camera plane, perpendicu
 
 **42 foundations:** [libft](https://github.com/agalvan-dc/libft) · [ft_printf](https://github.com/agalvan-dc/ft_printf) · [get_next_line](https://github.com/agalvan-dc/ft_get_next_line) · [BSQ](https://github.com/agalvan-dc/BSQ) · [Python Modules](https://github.com/agalvan-dc/Python_modules)
 
-## Shipped
+## A complete product, shipped end to end
+
+Systems work is not only kernels and allocators: it is also taking a real product from design to a tested, self-hosted deployment and closing it properly.
 
 ```mermaid
 flowchart LR
