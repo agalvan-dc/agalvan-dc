@@ -8,7 +8,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Systems+%26+backend+developer;C+%C2%B7+Linux+%C2%B7+POSIX+internals;FastAPI+%C2%B7+PostgreSQL+%C2%B7+Redis;I+build+the+layer+below" alt="Systems and backend developer" />
 
-2nd-year Telecommunications Engineering student at UC3M · 42 Madrid, level 5.5 · **Open to fully remote part-time work (~20 h/week, flexible)**
+2nd-year Telecommunications Engineering student at UC3M · 42 Madrid, level 6.26 · **Open to fully remote part-time work (~20 h/week, flexible)**
 
 I build the layers most people take for granted: **memory allocators, UNIX shells, concurrency primitives and graphics engines**. My favourite place is the boundary between C, the operating system and the hardware.
 
@@ -18,7 +18,7 @@ I build the layers most people take for granted: **memory allocators, UNIX shell
 <a href="https://www.linkedin.com/in/armando-galv%C3%A1n-31b88a434">
   <img src="https://img.shields.io/badge/LinkedIn-Armando%20Galv%C3%A1n-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<img src="https://img.shields.io/badge/42%20Madrid-Level%205.5-000000?style=flat-square&logo=42&logoColor=white" alt="42 Madrid" />
+<img src="https://img.shields.io/badge/42%20Madrid-Level%206.26-000000?style=flat-square&logo=42&logoColor=white" alt="42 Madrid" />
 <img src="https://img.shields.io/badge/UC3M-Telecommunications%20Engineering-A6192E?style=flat-square" alt="UC3M" />
 
 </div>
@@ -27,7 +27,7 @@ I build the layers most people take for granted: **memory allocators, UNIX shell
 
 ```console
 $ whoami
-armando — 2nd-year Telecommunications Engineering (UC3M) + 42 Madrid, level 5.5
+armando — 2nd-year Telecommunications Engineering (UC3M) + 42 Madrid, level 6.26
 $ cat /proc/armando/status
 State:    open to fully remote part-time work (~20 h/week, flexible, more in holidays)
 Stack:    C · Python · Linux/POSIX · FastAPI · PostgreSQL/PostGIS · Redis · Docker
@@ -39,7 +39,7 @@ English:  C1 certified, full professional fluency
 Two trainings, one way of working:
 
 - **Telecommunications Engineering (GITT), Universidad Carlos III de Madrid** — 2nd year. Settled ground so far: programming and network programming, digital electronics, signals and circuits, linear systems, statistics, linear algebra and calculus, systems architecture and access networks.
-- **42 Madrid** — project-based, peer-learning school with no lectures: every project is peer-reviewed and defended orally, and you unblock yourself. Level 5.5 in the Common Core, with advanced systems projects validated: a memory allocator from scratch (ft_malloc), a UNIX shell (Minishell), POSIX concurrency with FIFO/EDF schedulers (Codexion) and Docker infrastructure (Inception).
+- **42 Madrid** — project-based, peer-learning school with no lectures: every project is peer-reviewed and defended orally, and you unblock yourself. Level 6.26 in the Common Core, with advanced systems projects validated: a memory allocator from scratch (ft_malloc), a UNIX shell (Minishell), POSIX concurrency with FIFO/EDF schedulers (Codexion) and Docker infrastructure (Inception).
 - **English:** C1 certified, full professional fluency.
 - Outside code: federated swimming referee with the Federación Madrileña de Natación for three seasons — regulations, judgement and decisions under pressure, every weekend.
 
