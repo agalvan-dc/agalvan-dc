@@ -6,22 +6,42 @@
   <img alt="agalvan- — systems programming, C and Linux internals" src="assets/banner-light.svg" width="100%">
 </picture>
 
-**Software engineering student at 42 Madrid**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Systems+%26+backend+developer;C+%C2%B7+Linux+%C2%B7+POSIX+internals;FastAPI+%C2%B7+PostgreSQL+%C2%B7+Redis;I+build+the+layer+below" alt="Systems and backend developer" />
+
+2nd-year Telecommunications Engineering student at UC3M · 42 Madrid, level 5.5 · **Open to fully remote part-time work (20 h/week)**
 
 I build the layers most people take for granted: **memory allocators, UNIX shells, concurrency primitives and graphics engines**. My favourite place is the boundary between C, the operating system and the hardware.
 
 <a href="mailto:a.galvandecastro@gmail.com">
   <img src="https://img.shields.io/badge/Email-a.galvandecastro%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
 </a>
-<a href="https://github.com/agalvan-dc">
-  <img src="https://img.shields.io/badge/GitHub-agalvan--dc-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+<a href="https://www.linkedin.com/in/armando-galv%C3%A1n-31b88a434">
+  <img src="https://img.shields.io/badge/LinkedIn-Armando%20Galv%C3%A1n-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<img src="https://img.shields.io/badge/42%20Madrid-Student-000000?style=flat-square&logo=42&logoColor=white" alt="42 Madrid" />
-<img src="https://komarev.com/ghpvc/?username=agalvan-dc&color=a371f7&style=flat-square" alt="Profile views" />
+<img src="https://img.shields.io/badge/42%20Madrid-Level%205.5-000000?style=flat-square&logo=42&logoColor=white" alt="42 Madrid" />
+<img src="https://img.shields.io/badge/UC3M-Telecommunications%20Engineering-A6192E?style=flat-square" alt="UC3M" />
 
 </div>
 
 ---
+
+```console
+$ whoami
+armando — 2nd-year Telecommunications Engineering (UC3M) + 42 Madrid, level 5.5
+$ cat /proc/armando/status
+State:    open to fully remote part-time work (20 h/week, more in holidays)
+Stack:    C · Python · Linux/POSIX · FastAPI · PostgreSQL/PostGIS · Redis · Docker
+English:  C1 certified, full professional fluency
+```
+
+## Background
+
+Two trainings, one way of working:
+
+- **Telecommunications Engineering (GITT), Universidad Carlos III de Madrid** — 2nd year. Settled ground so far: programming and network programming, digital electronics, signals and circuits, linear systems, statistics, linear algebra and calculus, systems architecture and access networks.
+- **42 Madrid** — project-based, peer-learning school with no lectures: every project is peer-reviewed and defended orally, and you unblock yourself. Level 5.5 in the Common Core, with advanced systems projects validated: a memory allocator from scratch (ft_malloc), a UNIX shell (Minishell), POSIX concurrency with FIFO/EDF schedulers (Codexion) and Docker infrastructure (Inception).
+- **English:** C1 certified, full professional fluency.
+- Outside code: federated swimming referee with the Federación Madrileña de Natación for three seasons — regulations, judgement and decisions under pressure, every weekend.
 
 ## Focus
 
@@ -29,7 +49,7 @@ I build the layers most people take for granted: **memory allocators, UNIX shell
 | --- | --- |
 | **Systems programming** | Processes, file descriptors, signals, POSIX threads, `mmap`/`brk` and dynamic memory. |
 | **Algorithms & data structures** | Schedulers, graph search, pathfinding and sorting under strict operation budgets. |
-| **Tooling & infrastructure** | Linux, Make, Docker, CI and reproducible development environments. |
+| **Backend & infrastructure** | Async APIs, PostgreSQL, Redis, Docker, CI and reproducible, self-hosted deployments. |
 
 I care about understanding the layer below: measuring instead of guessing, testing against reference behaviour, and leaving systems that are reproducible. Currently going deeper into operating-system internals, debuggers and performance tooling.
 
@@ -80,11 +100,25 @@ A Wolfenstein-style engine built from first principles: camera plane, perpendicu
 
 **42 foundations:** [libft](https://github.com/agalvan-dc/libft) · [ft_printf](https://github.com/agalvan-dc/ft_printf) · [get_next_line](https://github.com/agalvan-dc/ft_get_next_line) · [BSQ](https://github.com/agalvan-dc/BSQ) · [Python Modules](https://github.com/agalvan-dc/Python_modules)
 
-## Currently building
+## Shipped
 
-Private repositories, documented and tested but not public yet:
+```mermaid
+flowchart LR
+    subgraph Client["📱 Flutter client"]
+        UI["Riverpod UI<br/>offline outbox"]
+    end
+    subgraph Host["🖥️ Debian host · Docker Compose"]
+        API["FastAPI async<br/>REST + WebSocket"]
+        DB[("PostgreSQL 16<br/>PostGIS")]
+        R[("Redis<br/>pub/sub · rate limit")]
+    end
+    UI -- "HTTPS/WSS via Tailscale" --> API
+    API --> DB
+    API --> R
+    API -- "FCM push" --> UI
+```
 
-- **Our Places** — full-stack shared-journal app: Flutter/Riverpod client, FastAPI + PostgreSQL/PostGIS backend, Redis, WebSockets, Docker and CI. 500+ backend tests and 200 Flutter test declarations.
+- **Our Places** — a finished, fully tested private product: a shared journal app for two, self-hosted on Debian. Flutter/Riverpod client; async FastAPI backend with PostgreSQL/PostGIS and Redis; WebSockets and presence-aware push; Argon2id auth with rotating refresh tokens and reuse detection; hardened Docker Compose behind Tailscale; backups with checksums and a tested restore. 503 backend tests defined (345 unit + 158 integration against real PostGIS/Redis), ~200 Flutter tests, 74.7% coverage with a 70% CI gate, 18 Alembic migrations and an incident runbook.
 - **RAG against the machine** — code-aware retrieval over the vLLM source tree: AST/Markdown chunking, hand-written BM25, constrained generation and recall evaluation.
 
 ## Tech stack
@@ -129,23 +163,31 @@ Private repositories, documented and tested but not public yet:
   <img src="github-metrics.svg" alt="GitHub metrics: languages, contribution calendar, activity and repositories" width="480" />
 </p>
 
-### Contribution snake
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=agalvan-dc&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" height="150" />
+  <img src="https://streak-stats.demolab.com/?user=agalvan-dc&theme=transparent&hide_border=true" alt="Contribution streak" height="150" />
+</p>
 
+<details>
+<summary><b>🐍 Contribution snake</b> — because every systems profile deserves one easter egg</summary>
+<br/>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="github-snake.svg" />
   <img alt="Contribution snake" src="github-snake.svg" />
 </picture>
+</details>
 
 ## Contact
 
-Always open to talk about systems, low-level code, tooling or a good debugging story.
+Open to fully remote part-time roles in systems, backend or telecommunications software (20 h/week during term time, more during holidays). Always glad to talk about systems, low-level code, tooling or a good debugging story.
 
 - Email: [a.galvandecastro@gmail.com](mailto:a.galvandecastro@gmail.com)
+- LinkedIn: [Armando Galván](https://www.linkedin.com/in/armando-galv%C3%A1n-31b88a434)
 - GitHub: [@agalvan-dc](https://github.com/agalvan-dc)
 
 ---
 
 <div align="center">
-  <sub>Profile assets generated with <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> and <a href="https://github.com/Platane/snk">Platane/snk</a>.</sub>
+  <sub>Profile assets generated with <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>.</sub>
 </div>
