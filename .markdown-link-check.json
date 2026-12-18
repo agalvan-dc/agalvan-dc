@@ -4,7 +4,8 @@
     { "pattern": "\\.svg$" },
     { "pattern": "^#gh-(light|dark)-mode-only$" },
     { "pattern": "komarev\\.com" },
-    { "pattern": "shields\\.io" }
+    { "pattern": "shields\\.io" },
+    { "pattern": "linkedin\\.com" }
   ],
   "aliveStatusCodes": [200, 206, 403, 429]
 }
