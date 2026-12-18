@@ -170,8 +170,3 @@ Open to fully remote part-time roles in systems, backend or telecommunications s
 - LinkedIn: [Armando Galván](https://www.linkedin.com/in/armando-galv%C3%A1n-31b88a434)
 - GitHub: [@agalvan-dc](https://github.com/agalvan-dc)
 
----
-
-<div align="center">
-  <sub>Profile assets generated with <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>.</sub>
-</div>
