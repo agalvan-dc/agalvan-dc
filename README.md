@@ -158,9 +158,8 @@ flowchart LR
 ## GitHub activity
 
 <div align="center">
-  <img src="github-metrics.svg" alt="GitHub metrics: languages, contribution calendar, activity and repositories" width="360" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=agalvan-dc&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" height="120" />
-  <img src="https://streak-stats.demolab.com/?user=agalvan-dc&theme=transparent&hide_border=true" alt="Contribution streak" height="120" />
+  <img src="https://streak-stats.demolab.com/?user=agalvan-dc&theme=transparent&hide_border=true" alt="Total contributions, current streak and longest streak" height="120" />
 </div>
 
 ## Contact
