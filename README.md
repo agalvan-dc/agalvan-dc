@@ -123,38 +123,37 @@ flowchart LR
 - **Our Places** — a finished, fully tested private product: a shared journal app for two, self-hosted on Debian. Flutter/Riverpod client; async FastAPI backend with PostgreSQL/PostGIS and Redis; WebSockets and presence-aware push; Argon2id auth with rotating refresh tokens and reuse detection; hardened Docker Compose behind Tailscale; backups with checksums and a tested restore. 503 backend tests defined (345 unit + 158 integration against real PostGIS/Redis), ~200 Flutter tests, 74.7% coverage with a 70% CI gate, 18 Alembic migrations and an incident runbook.
 - **RAG against the machine** — code-aware retrieval over the vLLM source tree: AST/Markdown chunking, hand-written BM25, constrained generation and recall evaluation.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=4&section=header" width="100%" alt="" />
-
 ## Tech stack
 
-<div align="center">
+**Languages**&nbsp;
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
-**Languages**
+**Systems**&nbsp;
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![POSIX](https://img.shields.io/badge/POSIX-syscalls-4E9A06?style=flat-square)
+![pthreads](https://img.shields.io/badge/pthreads-concurrency-8A2BE2?style=flat-square)
+![Valgrind](https://img.shields.io/badge/Valgrind-memory%20checks-6E4C13?style=flat-square)
+![GDB](https://img.shields.io/badge/GDB-debugging-A42E2B?style=flat-square)
+![GNU Make](https://img.shields.io/badge/GNU%20Make-build-427819?style=flat-square&logo=gnu-make&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=c,py,bash,java&theme=dark" alt="C, Python, Bash, Java" height="48" />
-<img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" height="28" />
+**Infrastructure & tooling**&nbsp;
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F1502F?style=flat-square&logo=git&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
 
-**Systems**
-
-<img src="https://skillicons.dev/icons?i=linux&theme=dark" alt="Linux" height="48" />
-<img src="https://img.shields.io/badge/POSIX-syscalls-4E9A06?style=flat-square" alt="POSIX" height="28" />
-<img src="https://img.shields.io/badge/pthreads-concurrency-8A2BE2?style=flat-square" alt="pthreads" height="28" />
-<img src="https://img.shields.io/badge/Valgrind-memory%20checks-6E4C13?style=flat-square" alt="Valgrind" height="28" />
-<img src="https://img.shields.io/badge/GDB-debugging-A42E2B?style=flat-square" alt="GDB" height="28" />
-<img src="https://img.shields.io/badge/GNU%20Make-build-427819?style=flat-square&logo=gnu-make&logoColor=white" alt="GNU Make" height="28" />
-
-**Infrastructure & tooling**
-
-<img src="https://skillicons.dev/icons?i=docker,nginx,postgres,redis,githubactions,git,neovim&theme=dark" alt="Docker, NGINX, PostgreSQL, Redis, GitHub Actions, Git, Neovim" height="48" />
-
-**Python ecosystem**
-
-<img src="https://skillicons.dev/icons?i=fastapi&theme=dark" alt="FastAPI" height="48" />
-<img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" height="28" />
-<img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" height="28" />
-<img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=astral&logoColor=white" alt="uv" height="28" />
-
-</div>
+**Python ecosystem**&nbsp;
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![uv](https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=astral&logoColor=white)
 
 ## GitHub activity
 
