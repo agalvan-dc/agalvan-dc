@@ -8,7 +8,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Systems+%26+backend+developer;C+%C2%B7+Linux+%C2%B7+POSIX+internals;FastAPI+%C2%B7+PostgreSQL+%C2%B7+Redis;I+build+the+layer+below" alt="Systems and backend developer" />
 
-2nd-year Telecommunications Engineering student at UC3M · 42 Madrid, level 6.26 · **Open to fully remote part-time work (~20 h/week, flexible)**
+2nd-year Telecommunications Engineering student at UC3M · 42 Madrid · **Open to fully remote part-time work (~20 h/week, flexible)**
 
 I build the layers most people take for granted: **memory allocators, UNIX shells, concurrency primitives and graphics engines**. My favourite place is the boundary between C, the operating system and the hardware.
 
