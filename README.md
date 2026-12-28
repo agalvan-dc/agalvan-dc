@@ -27,7 +27,7 @@ I build the layers most people take for granted: **memory allocators, UNIX shell
 
 ```console
 $ whoami
-armando — 2nd-year Telecommunications Engineering (UC3M) + 42 Madrid, level 6.26
+armando — 2nd-year Telecommunications Engineering (UC3M) + 42 Madrid
 $ cat /proc/armando/status
 State:    open to fully remote part-time work (~20 h/week, flexible, more in holidays)
 Stack:    C · Python · Linux/POSIX · FastAPI · PostgreSQL/PostGIS · Redis · Docker
@@ -39,7 +39,7 @@ English:  C1 certified, full professional fluency
 Two trainings, one way of working:
 
 - **Telecommunications Engineering (GITT), Universidad Carlos III de Madrid** — 2nd year. Settled ground so far: programming and network programming, digital electronics, signals and circuits, linear systems, statistics, linear algebra and calculus, systems architecture and access networks.
-- **42 Madrid** — project-based, peer-learning school with no lectures: every project is peer-reviewed and defended orally, and you unblock yourself. Level 6.26 in the Common Core, with advanced systems projects validated: a memory allocator from scratch (ft_malloc), a UNIX shell (Minishell), POSIX concurrency with FIFO/EDF schedulers (Codexion) and Docker infrastructure (Inception).
+- **42 Madrid** — project-based, peer-learning school with no lectures: every project is peer-reviewed and defended orally, and you unblock yourself. Advanced systems projects validated: a memory allocator from scratch (ft_malloc), a UNIX shell (Minishell), POSIX concurrency with FIFO/EDF schedulers (Codexion) and Docker infrastructure (Inception).
 - **English:** C1 certified, full professional fluency.
 - Outside code: federated swimming referee with the Federación Madrileña de Natación for three seasons — regulations, judgement and decisions under pressure, every weekend.
 
